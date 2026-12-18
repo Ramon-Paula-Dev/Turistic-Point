@@ -18,3 +18,11 @@ Execute `npm run dev` e abra o endereço informado pelo Vite. Para validação e
 ## Demonstração
 
 Com dados fictícios, cadastre uma conta, confira o comportamento para cadastro duplicado, faça login e encerre a sessão. Confirme que as telas restritas continuam protegidas após atualizar a página.
+
+## Arquitetura
+
+- [Rotas da aplicação](src/Front/App.jsx)
+- [Telas e navegação](src/Front/Pages)
+- [Cliente Supabase](src/Service/supabaseClient.js)
+
+Projeto acadêmico em equipe. A demonstração online depende de configuração e testes das políticas do banco. Use apenas dados fictícios em qualquer ambiente de demonstração.
